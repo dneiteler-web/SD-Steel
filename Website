@@ -1,0 +1,1197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>SD STEEL | Sekhukhune District Steel</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="SD STEEL (Sekhukhune District Steel) – high-quality steel and metal products for construction, mining, agriculture and industry in Limpopo and South Africa." />
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --primary: #0c4a6e;   /* deep steel blue */
+      --primary-dark: #082f49;
+      --accent: #f97316;    /* warm orange accent */
+      --bg: #0f172a;        /* dark navy background */
+      --light: #f9fafb;
+      --muted: #9ca3af;
+      --border: #1f2937;
+      --radius: 8px;
+      --shadow-soft: 0 18px 45px rgba(15, 23, 42, 0.55);
+      --max-width: 1200px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Poppins", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: radial-gradient(circle at top, #1f2937 0, #020617 55%, #000 100%);
+      color: var(--light);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    /* Layout */
+
+    .page {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      backdrop-filter: blur(14px);
+      background: linear-gradient(to bottom, rgba(15, 23, 42, 0.95), rgba(15, 23, 42, 0.6));
+      border-bottom: 1px solid rgba(148, 163, 184, 0.18);
+    }
+
+    .nav {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 0.8rem 1.25rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .nav-left {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .logo-mark {
+      width: 40px;
+      height: 40px;
+      border-radius: 12px;
+      background: radial-gradient(circle at 30% 0, #38bdf8, #0f172a 60%, #000);
+      border: 1px solid rgba(148, 163, 184, 0.6);
+      box-shadow: 0 10px 25px rgba(15, 23, 42, 0.65);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 1rem;
+      letter-spacing: 1px;
+    }
+
+    .logo-text {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .logo-text span:first-child {
+      font-weight: 700;
+      font-size: 1.1rem;
+      letter-spacing: 0.08em;
+    }
+
+    .logo-text span:last-child {
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 1.25rem;
+      font-size: 0.9rem;
+    }
+
+    .nav-links a {
+      color: #e5e7eb;
+      padding-bottom: 2px;
+      border-bottom: 1px solid transparent;
+      transition: color 0.18s ease, border-color 0.18s ease;
+    }
+
+    .nav-links a:hover {
+      color: #f97316;
+      border-color: #f97316;
+    }
+
+    .nav-cta {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .badge {
+      font-size: 0.7rem;
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+      border: 1px solid rgba(148, 163, 184, 0.7);
+      color: var(--muted);
+    }
+
+    .btn {
+      border-radius: 999px;
+      border: none;
+      cursor: pointer;
+      padding: 0.55rem 1.1rem;
+      font-size: 0.85rem;
+      font-weight: 500;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      background: linear-gradient(to right, var(--accent), #fed7aa);
+      color: #111827;
+      box-shadow: 0 12px 30px rgba(248, 113, 22, 0.4);
+      transition: transform 0.14s ease, box-shadow 0.14s ease;
+      white-space: nowrap;
+    }
+
+    .btn:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 16px 40px rgba(248, 113, 22, 0.55);
+    }
+
+    .btn-outline {
+      border-radius: 999px;
+      padding: 0.5rem 1.05rem;
+      font-size: 0.8rem;
+      border: 1px solid rgba(148, 163, 184, 0.9);
+      background: rgba(15, 23, 42, 0.4);
+      color: #e5e7eb;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      transition: background 0.16s ease, border-color 0.16s ease, transform 0.12s ease;
+    }
+
+    .btn-outline:hover {
+      background: rgba(30, 64, 175, 0.7);
+      border-color: rgba(191, 219, 254, 0.9);
+      transform: translateY(-1px);
+    }
+
+    /* Hero */
+
+    main {
+      flex: 1;
+    }
+
+    .hero {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 2.5rem 1.25rem 3.5rem;
+      display: grid;
+      grid-template-columns: minmax(0, 1.4fr) minmax(0, 1.1fr);
+      gap: 2.5rem;
+      align-items: center;
+    }
+
+    .hero-kicker {
+      font-size: 0.78rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 0.75rem;
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+
+    .hero-kicker::before {
+      content: "";
+      width: 34px;
+      height: 1px;
+      border-radius: 999px;
+      background: linear-gradient(to right, #22d3ee, transparent);
+    }
+
+    .hero h1 {
+      font-size: clamp(2.2rem, 4vw, 3rem);
+      line-height: 1.1;
+      margin-bottom: 1rem;
+    }
+
+    .hero h1 span.highlight {
+      background: linear-gradient(to right, #38bdf8, #f97316);
+      -webkit-background-clip: text;
+      color: transparent;
+    }
+
+    .hero-subtitle {
+      color: #cbd5f5;
+      font-size: 0.98rem;
+      max-width: 35rem;
+      margin-bottom: 1.75rem;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.9rem;
+      align-items: center;
+      margin-bottom: 1.4rem;
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.4rem;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    .hero-meta span strong {
+      display: block;
+      color: #e5e7eb;
+      font-size: 0.9rem;
+    }
+
+    .hero-right {
+      position: relative;
+    }
+
+    .hero-card {
+      background: radial-gradient(circle at 0 0, rgba(59, 130, 246, 0.33), transparent 55%),
+        radial-gradient(circle at 100% 100%, rgba(248, 250, 252, 0.07), transparent 60%),
+        rgba(15, 23, 42, 0.96);
+      border-radius: 26px;
+      padding: 1.9rem 1.7rem;
+      border: 1px solid rgba(148, 163, 184, 0.5);
+      box-shadow: var(--shadow-soft);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at 0 0, rgba(56, 189, 248, 0.18), transparent 55%);
+      opacity: 0.7;
+      mix-blend-mode: screen;
+      pointer-events: none;
+    }
+
+    .hero-card-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 1.2rem;
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero-card-title {
+      font-size: 0.95rem;
+      font-weight: 600;
+    }
+
+    .hero-chip {
+      font-size: 0.72rem;
+      padding: 0.22rem 0.6rem;
+      border-radius: 999px;
+      background: rgba(15, 23, 42, 0.85);
+      border: 1px solid rgba(148, 163, 184, 0.75);
+      color: var(--muted);
+    }
+
+    .hero-metrics {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.75rem;
+      margin-bottom: 1.4rem;
+      position: relative;
+      z-index: 1;
+    }
+
+    .metric {
+      padding: 0.75rem 0.9rem;
+      border-radius: 12px;
+      background: rgba(15, 23, 42, 0.9);
+      border: 1px solid rgba(31, 41, 55, 0.9);
+    }
+
+    .metric-label {
+      font-size: 0.73rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      margin-bottom: 0.25rem;
+    }
+
+    .metric-value {
+      font-size: 0.95rem;
+      font-weight: 600;
+    }
+
+    .hero-card-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      font-size: 0.75rem;
+      color: var(--muted);
+      position: relative;
+      z-index: 1;
+    }
+
+    .pill {
+      padding: 0.3rem 0.6rem;
+      border-radius: 999px;
+      border: 1px solid rgba(148, 163, 184, 0.5);
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+    }
+
+    .hero-glow {
+      position: absolute;
+      inset: -40px;
+      background: radial-gradient(circle at 120% -20%, rgba(249, 115, 22, 0.16), transparent 60%);
+      pointer-events: none;
+      mix-blend-mode: screen;
+    }
+
+    /* Sections */
+
+    section {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 1rem 1.25rem 2.75rem;
+    }
+
+    .section-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      margin-bottom: 1.6rem;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      border-top: 1px solid rgba(31, 41, 55, 0.9);
+      padding-top: 1.6rem;
+    }
+
+    .section-title {
+      font-size: 1.1rem;
+      font-weight: 600;
+    }
+
+    .section-kicker {
+      font-size: 0.72rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 0.25rem;
+    }
+
+    .section-description {
+      font-size: 0.88rem;
+      color: var(--muted);
+      max-width: 28rem;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+      gap: 1.6rem;
+      align-items: flex-start;
+    }
+
+    .card {
+      background: rgba(15, 23, 42, 0.9);
+      border-radius: var(--radius);
+      border: 1px solid rgba(31, 41, 55, 0.95);
+      padding: 1.1rem 1.2rem;
+      box-shadow: 0 18px 40px rgba(15, 23, 42, 0.7);
+    }
+
+    .card h3 {
+      font-size: 0.98rem;
+      margin-bottom: 0.4rem;
+    }
+
+    .card p {
+      font-size: 0.86rem;
+      color: #e5e7eb;
+    }
+
+    ul {
+      list-style: none;
+      margin: 0.3rem 0 0;
+      padding: 0;
+    }
+
+    ul li {
+      font-size: 0.86rem;
+      color: #e5e7eb;
+      padding-left: 1.1rem;
+      position: relative;
+      margin-bottom: 0.3rem;
+    }
+
+    ul li::before {
+      content: "•";
+      position: absolute;
+      left: 0;
+      top: 0;
+      color: var(--accent);
+    }
+
+    .pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+      margin-top: 0.4rem;
+    }
+
+    .pill-sm {
+      font-size: 0.78rem;
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+      border: 1px solid rgba(148, 163, 184, 0.6);
+      color: var(--muted);
+      background: rgba(15, 23, 42, 0.7);
+    }
+
+    .columns-3 {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1rem;
+    }
+
+    .columns-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1rem;
+    }
+
+    .muted {
+      color: var(--muted);
+      font-size: 0.86rem;
+    }
+
+    /* Contact */
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+      gap: 1.5rem;
+      align-items: flex-start;
+    }
+
+    .contact-item {
+      font-size: 0.86rem;
+      margin-bottom: 0.4rem;
+    }
+
+    .contact-item span {
+      display: block;
+      color: var(--muted);
+      font-size: 0.78rem;
+    }
+
+    .contact-form {
+      display: grid;
+      gap: 0.7rem;
+    }
+
+    .field-group {
+      display: flex;
+      flex-direction: column;
+      gap: 0.25rem;
+      font-size: 0.8rem;
+    }
+
+    .field-group label {
+      color: var(--muted);
+    }
+
+    .field-group input,
+    .field-group textarea {
+      border-radius: 8px;
+      border: 1px solid rgba(55, 65, 81, 0.9);
+      background: rgba(15, 23, 42, 0.95);
+      padding: 0.55rem 0.7rem;
+      color: #e5e7eb;
+      font-size: 0.85rem;
+      outline: none;
+      resize: vertical;
+      min-height: 40px;
+    }
+
+    .field-group input:focus,
+    .field-group textarea:focus {
+      border-color: #38bdf8;
+      box-shadow: 0 0 0 1px rgba(56, 189, 248, 0.5);
+    }
+
+    small {
+      font-size: 0.74rem;
+      color: var(--muted);
+    }
+
+    /* Footer */
+
+    footer {
+      border-top: 1px solid rgba(31, 41, 55, 0.95);
+      padding: 1.4rem 1.25rem 1.8rem;
+      margin-top: 1rem;
+      font-size: 0.76rem;
+      color: var(--muted);
+      background: radial-gradient(circle at 0 0, rgba(56, 189, 248, 0.16), transparent 55%);
+    }
+
+    .footer-inner {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .footer-right {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .footer-right a {
+      text-decoration: underline;
+      text-decoration-style: dotted;
+    }
+
+    /* Responsive */
+
+    @media (max-width: 900px) {
+      .hero {
+        grid-template-columns: minmax(0, 1fr);
+        padding-top: 1.8rem;
+      }
+
+      .hero-right {
+        order: -1;
+      }
+
+      .grid-2,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .columns-3 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .nav-links {
+        display: none;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .hero {
+        padding-top: 1.5rem;
+        padding-bottom: 2.5rem;
+      }
+
+      .section-header {
+        padding-top: 1.2rem;
+      }
+
+      .columns-3,
+      .columns-2 {
+        grid-template-columns: 1fr;
+      }
+
+      .nav {
+        padding-inline: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+<div class="page">
+  <header>
+    <div class="nav">
+      <div class="nav-left">
+        <div class="logo-mark">SD</div>
+        <div class="logo-text">
+          <span>SD STEEL</span>
+          <span>Sekhukhune District Steel</span>
+        </div>
+      </div>
+
+      <nav class="nav-links">
+        <a href="#about">About</a>
+        <a href="#products">Products</a>
+        <a href="#industries">Industries</a>
+        <a href="#mining">Mining</a>
+        <a href="#team">Leadership</a>
+        <a href="#compliance">Compliance</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-cta">
+        <div class="badge">Limpopo • South Africa</div>
+        <a href="#contact" class="btn">
+          Get a steel quote
+          <span>➜</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="top">
+      <div>
+        <div class="hero-kicker">
+          Forged in Strength, Built for the Future
+        </div>
+        <h1>
+          Steel solutions for<br />
+          <span class="highlight">construction, mining & industry</span>
+        </h1>
+        <p class="hero-subtitle">
+          SD STEEL (Sekhukhune District Steel) supplies durable, precision-engineered steel and metal products to
+          construction, mining, agriculture, manufacturing, and commercial projects across Limpopo and South Africa.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#contact" class="btn">
+            Request a quote
+            <span>⟶</span>
+          </a>
+          <a href="#products" class="btn-outline">
+            View products & services
+          </a>
+        </div>
+
+        <div class="hero-meta">
+          <span>
+            <strong>Local, reliable supply</strong>
+            Based in the Sekhukhune District with strong national backing.
+          </span>
+          <span>
+            <strong>Mining-ready partner</strong>
+            Compliant, safety-focused and ready for large-scale tenders.
+          </span>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="hero-card">
+          <div class="hero-card-header">
+            <div>
+              <div class="hero-card-title">Steel Supply Snapshot</div>
+              <small class="muted">Focused on quality, delivery & community impact</small>
+            </div>
+            <span class="hero-chip">Youth-owned • SA</span>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="metric">
+              <div class="metric-label">Core focus</div>
+              <div class="metric-value">Steel & metal supply</div>
+            </div>
+            <div class="metric">
+              <div class="metric-label">Sectors served</div>
+              <div class="metric-value">Construction • Mining • Agri</div>
+            </div>
+            <div class="metric">
+              <div class="metric-label">Location</div>
+              <div class="metric-value">Sekhukhune, Limpopo</div>
+            </div>
+            <div class="metric">
+              <div class="metric-label">Coverage</div>
+              <div class="metric-value">Limpopo & SA wide</div>
+            </div>
+          </div>
+
+          <div class="hero-card-footer">
+            <div>
+              <strong style="font-size:0.86rem;">Backed by major SA steel supplier</strong>
+              <div>Competitive pricing, consistent stock, and reliable lead times.</div>
+            </div>
+            <div class="pill">
+              <span style="font-size:0.8rem;">Mining tenders ready</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-glow"></div>
+      </div>
+    </section>
+
+    <!-- About / Mission / Vision -->
+    <section id="about">
+      <div class="section-header">
+        <div>
+          <div class="section-kicker">Company Overview</div>
+          <h2 class="section-title">About SD STEEL</h2>
+        </div>
+        <p class="section-description">
+          Proudly South African and locally based in the Sekhukhune District, SD STEEL exists to empower local growth
+          through better access to steel and metal products, paired with reliable service and strong community focus.
+        </p>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <h3>Who we are</h3>
+          <p>
+            SD STEEL (Sekhukhune District Steel) was founded by two young entrepreneurs with a shared vision to build
+            something meaningful in South Africa. From our base in the Sekhukhune District, we supply high-quality steel
+            and metal products, with essential items held in stock and the ability to source and deliver on demand.
+          </p>
+          <p style="margin-top:0.6rem;">
+            Our focus is simple: <strong>customer satisfaction, reliability, and long-term relationships</strong> with our
+            clients and communities.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>Mission & Vision</h3>
+          <p>
+            <strong>Mission:</strong> To deliver durable, precision-engineered steel products and supply that empower
+            industries, strengthen communities, and contribute to sustainable development within the Sekhukhune District
+            and beyond.
+          </p>
+          <p style="margin-top:0.6rem;">
+            <strong>Vision:</strong> To become the leading steel solutions provider in Limpopo and South Africa, known for
+            innovation, integrity, and uncompromising quality.
+          </p>
+          <div style="margin-top:0.7rem;">
+            <strong style="font-size:0.85rem;">Core values</strong>
+            <ul>
+              <li>Quality – every product meets high strength and durability standards.</li>
+              <li>Integrity – transparent, honest, and ethical business practices.</li>
+              <li>Innovation – continuously improving steel solutions and services.</li>
+              <li>Community – creating jobs and supporting local growth.</li>
+              <li>Sustainability – responsible sourcing and environmental awareness.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Products & Capabilities -->
+    <section id="products">
+      <div class="section-header">
+        <div>
+          <div class="section-kicker">Products & Services</div>
+          <h2 class="section-title">Steel Products & Capabilities</h2>
+        </div>
+        <p class="section-description">
+          From standard stock items to custom fabrication, SD STEEL provides a full-service steel offering tailored to
+          industrial, construction, and mining requirements.
+        </p>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <h3>Product offering</h3>
+          <p>We supply a wide range of steel and metal products, including:</p>
+          <ul>
+            <li>All steel and metal products supplied on request.</li>
+            <li>
+              Stock of essential steel items: beams, sheets, pipes, channels, mesh, bolts and more.
+            </li>
+            <li>Custom cutting, fabrication and welding.</li>
+            <li>Surface finishing as required by project specifications.</li>
+            <li>On-site delivery and logistics support.</li>
+            <li>Rapid sourcing for urgent and large-scale orders.</li>
+          </ul>
+          <div class="pill-row">
+            <span class="pill-sm">Structural steel</span>
+            <span class="pill-sm">General steel</span>
+            <span class="pill-sm">Industrial components</span>
+            <span class="pill-sm">Custom fabrication</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Competitive advantage</h3>
+          <p>
+            SD STEEL is backed by one of South Africa’s largest and most respected steel suppliers. This strategic
+            partnership allows us to:
+          </p>
+          <ul>
+            <li>Remain highly competitive on pricing and availability.</li>
+            <li>Import steel and metal products directly when required.</li>
+            <li>Meet large-scale and long-term supply demands.</li>
+            <li>Maintain consistent quality and reliability.</li>
+          </ul>
+          <p style="margin-top:0.6rem;">
+            Whether it’s a once-off order or an ongoing supply contract, SD STEEL is equipped to support your operations
+            with dependable steel solutions.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Industries -->
+    <section id="industries">
+      <div class="section-header">
+        <div>
+          <div class="section-kicker">Industries We Serve</div>
+          <h2 class="section-title">Sectors & Applications</h2>
+        </div>
+        <p class="section-description">
+          Our steel products support a wide range of infrastructure, industrial and commercial applications.
+        </p>
+      </div>
+
+      <div class="columns-3">
+        <div class="card">
+          <h3>Construction & Infrastructure</h3>
+          <p class="muted">
+            Structural steel and general steel products for buildings, civil works, infrastructure upgrades and
+            maintenance.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Mining & Heavy Industry</h3>
+          <p class="muted">
+            Mining infrastructure, maintenance steel, safety structures and plant support systems for both surface and
+            underground operations.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Agriculture & Farming</h3>
+          <p class="muted">
+            Steel for sheds, fencing, equipment, storage facilities and farm infrastructure projects.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Manufacturing & Engineering</h3>
+          <p class="muted">
+            Raw steel and fabricated components for engineering workshops, OEMs, and manufacturing operations.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Residential & Commercial</h3>
+          <p class="muted">
+            Steel solutions for property developers, contractors and private projects, including security and finishing
+            elements.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Mining readiness -->
+    <section id="mining">
+      <div class="section-header">
+        <div>
+          <div class="section-kicker">Mining Readiness</div>
+          <h2 class="section-title">Built for Mining Operations</h2>
+        </div>
+        <p class="section-description">
+          With strong roots in the Sekhukhune mining region and direct mining experience in our leadership, SD STEEL is
+          designed to support demanding mining environments.
+        </p>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <h3>Mining supply focus</h3>
+          <p>
+            SD STEEL is positioned to supply structural and general-use steel for critical mining applications, including:
+          </p>
+          <ul>
+            <li>Mining infrastructure and expansion projects.</li>
+            <li>Plant and machinery repair and maintenance steel.</li>
+            <li>Site fencing, security and safety barriers.</li>
+            <li>Surface and underground support systems.</li>
+          </ul>
+          <p style="margin-top:0.6rem;">
+            We understand the importance of adherence to mine safety protocols, quality standards, and reliable delivery
+            schedules.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>Health, Safety & Environment (HSE)</h3>
+          <p>
+            Safety and environmental responsibility are non-negotiable at SD STEEL. We:
+          </p>
+          <ul>
+            <li>Align with Occupational Health and Safety (OHS) requirements.</li>
+            <li>Promote safe working practices across all operations.</li>
+            <li>Follow responsible sourcing, recycling and waste-minimisation practices.</li>
+          </ul>
+          <p style="margin-top:0.6rem;">
+            Our goal is to support mining operations with steel solutions that are safe, compliant, and sustainable.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Team -->
+    <section id="team">
+      <div class="section-header">
+        <div>
+          <div class="section-kicker">Leadership</div>
+          <h2 class="section-title">Founders & Experience</h2>
+        </div>
+        <p class="section-description">
+          SD STEEL is led by experienced professionals who combine business leadership with mining sector insight and
+          strong local networks.
+        </p>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <h3>Our Story</h3>
+          <p>
+            SD STEEL (Pty) Ltd is led by lifelong friends and directors
+            <strong>Gideon Johannes (Duan) Neiteler</strong> and <strong>Tshepo Belle</strong>, who met at Die Hoërskool
+            Menlopark in Pretoria more than 15 years ago.
+          </p>
+          <p style="margin-top:0.6rem;">
+            After building their own careers and businesses, they joined forces to create a proudly South African,
+            community-driven steel company that supports industrial and economic growth in the Sekhukhune District and
+            beyond.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>Industry experience</h3>
+          <ul>
+            <li>
+              <strong>Gideon Neiteler</strong> – Branch Manager at one of Africa’s largest car dealerships, with deep
+              experience in high-volume operations, customer service, business management and strategic growth.
+            </li>
+            <li>
+              <strong>Tshepo Belle</strong> – Active in the mining sector with one of the largest mining companies in the
+              Sekhukhune District, bringing firsthand understanding of mining requirements and networks.
+            </li>
+          </ul>
+          <p style="margin-top:0.6rem;">
+            Together, they ensure SD STEEL is professional, responsive and aligned with industry expectations, backed by
+            a strong national steel supply partner.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Compliance -->
+    <section id="compliance">
+      <div class="section-header">
+        <div>
+          <div class="section-kicker">Compliance</div>
+          <h2 class="section-title">Legal & Registration Details</h2>
+        </div>
+        <p class="section-description">
+          SD STEEL is fully committed to meeting legal, tax and safety requirements, particularly for participation in
+          mining and public sector tenders.
+        </p>
+      </div>
+
+      <div class="columns-2">
+        <div class="card">
+          <h3>Company information</h3>
+          <ul>
+            <li><strong>Company Name:</strong> SD STEEL (Pty) Ltd (Sekhukhune District Steel)</li>
+            <li><strong>Company Type:</strong> Private Company (Pty) Ltd</li>
+            <li><strong>Registration Number:</strong> 2025/062902/07</li>
+            <li><strong>Tax Number:</strong> 9467735222</li>
+            <li><strong>Registration Date:</strong> 22 January 2025</li>
+            <li><strong>Business Start Date:</strong> 22 January 2025</li>
+            <li><strong>Enterprise Status:</strong> In Business</li>
+            <li><strong>Main Business:</strong> Supply of steel and metal products</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Compliance & certificates</h3>
+          <p class="muted">
+            Documentation and registrations maintained or in progress (details available on request):
+          </p>
+          <ul>
+            <li>Tax Clearance Certificate (SARS)</li>
+            <li>Central Supplier Database (CSD) registration</li>
+            <li>BBBEE level & certificate</li>
+            <li>COIDA compliance certificate</li>
+            <li>Letter of Good Standing</li>
+            <li>Public Liability Insurance</li>
+            <li>Occupational Health and Safety (OHS Act) compliance</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Community / Empowerment -->
+    <section id="community">
+      <div class="section-header">
+        <div>
+          <div class="section-kicker">Community</div>
+          <h2 class="section-title">Empowerment & Local Impact</h2>
+        </div>
+        <p class="section-description">
+          As a youth-owned business, SD STEEL is committed to creating opportunities within the Sekhukhune community and
+          surrounding regions.
+        </p>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <h3>Local empowerment</h3>
+          <ul>
+            <li>Prioritising hiring from within the Sekhukhune community.</li>
+            <li>Supporting skills development and training initiatives.</li>
+            <li>Working with local artisans and suppliers where possible.</li>
+          </ul>
+          <p style="margin-top:0.6rem;">
+            Our vision is to build a long-term, sustainable steel business that also strengthens local economies and
+            supports families in the region.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>Projects & references</h3>
+          <p>
+            SD STEEL has supported various small-scale fabrication and community projects in the Sekhukhune area and is
+            actively expanding into mining and infrastructure supply.
+          </p>
+          <p style="margin-top:0.6rem;">
+            References and detailed project lists are available on request. Contact us to discuss how we can support your
+            next project.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+      <div class="section-header">
+        <div>
+          <div class="section-kicker">Contact</div>
+          <h2 class="section-title">Request a Quote or Site Visit</h2>
+        </div>
+        <p class="section-description">
+          Share your bill of quantities, drawings or material list and our team will respond with pricing, lead times and
+          delivery options.
+        </p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="card">
+          <h3>Contact details</h3>
+          <div class="contact-item">
+            <span>Company</span>
+            SD STEEL (Sekhukhune District Steel)
+          </div>
+          <div class="contact-item">
+            <span>Head office / Operating area</span>
+            Sekhukhune District, Limpopo, South Africa
+          </div>
+          <div class="contact-item">
+            <span>Email</span>
+            <a href="mailto:info@sdsteel.co.za">info@sdsteel.co.za</a>
+          </div>
+          <div class="contact-item">
+            <span>Phone</span>
+            <a href="tel:+27101234567">+27 (0) 10 123 4567</a>
+          </div>
+          <div class="contact-item">
+            <span>Alternative email</span>
+            <a href="mailto:dneiteler@gmail.com">dneiteler@gmail.com</a>
+          </div>
+          <div class="contact-item">
+            <span>Registered address</span>
+            488 Botterklapper Street, 3 Nature Ridge, Pretoria, Gauteng, 0081
+          </div>
+
+          <hr style="border:0;border-top:1px solid rgba(31,41,55,0.9);margin:0.9rem 0;" />
+
+          <h3 style="font-size:0.95rem;margin-bottom:0.3rem;">Banking details <span style="font-size:0.7rem;color:var(--muted);font-weight:400;">(for approved clients)</span></h3>
+          <p class="muted">
+            Note: Only share banking details with verified clients and official documentation.
+          </p>
+          <ul style="margin-top:0.4rem;">
+            <li><strong>Bank:</strong> First National Bank (FNB)</li>
+            <li><strong>Account Type:</strong> Gold Business Account</li>
+            <li><strong>Account Name:</strong> SD STEEL (Pty) Ltd</li>
+            <li><strong>Account Number:</strong> 63137087151</li>
+            <li><strong>Branch Code:</strong> 255355</li>
+            <li><strong>SWIFT Code:</strong> FIRNZAJJ</li>
+          </ul>
+          <p class="muted" style="margin-top:0.35rem;">
+            Verification: Visit FNB &gt; Contact Us/Tools &gt; Verify Account Confirmation Letter. Reference:
+            VODS8CWHKWDP.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>Send us a message</h3>
+          <!-- This is a front-end only form.
+               To make it work, connect it to your email or CRM service (e.g. Formspree, Netlify Forms, etc.). -->
+          <form class="contact-form">
+            <div class="field-group">
+              <label for="name">Name &amp; Surname</label>
+              <input type="text" id="name" name="name" placeholder="Your full name" />
+            </div>
+            <div class="field-group">
+              <label for="company">Company / Mine / Project</label>
+              <input type="text" id="company" name="company" placeholder="Company or project name" />
+            </div>
+            <div class="field-group">
+              <label for="email">Email address</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" />
+            </div>
+            <div class="field-group">
+              <label for="phone">Contact number</label>
+              <input type="tel" id="phone" name="phone" placeholder="+27 ..." />
+            </div>
+            <div class="field-group">
+              <label for="message">Project details / material list</label>
+              <textarea id="message" name="message" rows="4" placeholder="Describe your requirements, quantities and timelines."></textarea>
+            </div>
+            <button type="submit" class="btn" style="width:max-content;margin-top:0.4rem;">
+              Submit enquiry
+            </button>
+            <small>
+              By sending this form you agree to be contacted by SD STEEL regarding your enquiry. For urgent requests,
+              please call us directly.
+            </small>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div>
+        © <span id="year"></span> SD STEEL (Pty) Ltd. All rights reserved.
+      </div>
+      <div class="footer-right">
+        <span>Forged in Strength, Built for the Future.</span>
+        <a href="#top">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+</div>
+
+<script>
+  // Set current year in footer
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
